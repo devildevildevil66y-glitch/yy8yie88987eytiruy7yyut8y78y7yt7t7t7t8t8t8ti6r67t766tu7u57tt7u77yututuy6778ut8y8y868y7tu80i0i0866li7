@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Clowns</title>
+
+<style>
+body {
+    margin: 0;
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    padding: 40px 60px;
+}
+
+.title {
+    font-size: 42px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.desc {
+    margin-top: 10px;
+    color: #aaa;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 220px);
+    gap: 40px;
+    padding: 20px 60px;
+}
+
+/* CARD */
+.card {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 220px;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.name {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.price {
+    font-size: 13px;
+    color: #ccc;
+}
+
+.sale {
+    color: red;
+    font-size: 12px;
+}
+
+/* SECOND ROW */
+.grid-bottom {
+    display: grid;
+    grid-template-columns: repeat(2, 220px);
+    gap: 40px;
+    padding: 40px 60px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <div class="title">🤡 Happy Clowns</div>
+    <div class="desc">
+        These clowns love to see children happy, but hate parents that dont want the clowns to have any fun.
+    </div>
+</div>
+
+<!-- TOP ROW -->
+<div class="grid">
+
+    <!-- Stitches -->
+    <div class="card" onclick="goEmpty()">
+        <img src="https://i.ibb.co/7JvHKFn2/20260319-052237.jpg">
+        <div class="name">Stitches</div>
+        <div class="price">Price: $800</div>
+        <div class="sale">Sale: $700 New Clown</div>
+    </div>
+
+    <!-- Smiley -->
+    <div class="card" onclick="goEmpty()">
+        <img src="https://i.ibb.co/cK1qmT7B/20260319-052324.jpg">
+        <div class="name">Smiley</div>
+        <div class="price">Price: $1,100</div>
+    </div>
+
+    <!-- Baggy -->
+    <div class="card" onclick="goEmpty()">
+        <img src="https://i.ibb.co/yF4T6KQC/20260319-052417.jpg">
+        <div class="name">Baggy</div>
+        <div class="price">Price: $1,000</div>
+        <div class="sale">Sale: $1,300</div>
+    </div>
+
+</div>
+
+<!-- BOTTOM ROW -->
+<div class="grid-bottom">
+
+    <!-- Fool Clown -->
+    <div class="card" onclick="goEmpty()">
+        <img src="https://i.ibb.co/VWyHdwcH/20260319-052457.jpg">
+        <div class="name">Fool Clown</div>
+        <div class="price">Price: $1,200</div>
+    </div>
+
+    <!-- Giggles (IMPORTANT) -->
+    <div class="card" onclick="goGiggles()">
+        <img src="https://i.ibb.co/rRwMQRj3/20260319-052522.jpg">
+        <div class="name">Giggles the Clown</div>
+        <div class="price">Price: $1,300 New Clown</div>
+    </div>
+
+</div>
+
+<script>
+function goEmpty() {
+    window.location.href = "about:blank";
+}
+
+function goGiggles() {
+    window.location.href = "https://devildevildevil66y-glitch.github.io/ccp0hiu99yyhg8tti7990jbbjuuuyhhouo90jhhbtui67ugjgi8po9i89iu989uy789hrevh8iyihuihuhhhhhjhi8hhiuyi8yyu/";
+}
+</script>
+
+</body>
+</html>
